@@ -1,0 +1,6 @@
+id: "custom.meta-graph"
+title: "Meta Graph (own Pages)"
+description: "Manage the user's own Facebook Pages through the Meta Graph API: settings, posts and video publish/schedule, comments, insights and Messenger replies."
+include_in_prompt: true
+require_auth: true
+aliases: ["Meta Graph API", "Facebook Page settings", "Graph API"]
